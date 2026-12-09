@@ -36,6 +36,6 @@ ul {
     text-decoration: none;
 }
 .nav a:hover {
-    color: light-yellow;
+    color:lightyellow;
     text-decoration: underline;
 }
