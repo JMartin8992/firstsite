@@ -26,6 +26,16 @@ ul {
 }
 .nav {
     display: flex;
-    gap: 20px;
     justify-content: space-between;
+    align-items: center;
+    background-color: teal;
+    padding: 15px 20px;
+}
+.nav a {
+    color: white;
+    text-decoration: none;
+}
+.nav a:hover {
+    color: light-yellow;
+    text-decoration: underline;
 }
