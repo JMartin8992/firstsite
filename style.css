@@ -24,3 +24,8 @@ ul {
     margin: 0 auto;
     padding: 20px;
 }
+.nav {
+    display: flex;
+    gap: 20px;
+    justify-content: space-between;
+}
