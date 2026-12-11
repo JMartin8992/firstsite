@@ -33,6 +33,17 @@
             main ul li {
                 list-style: none;
             }
+            .card {
+                border: 2px solid lightgray;
+                padding: 20px;
+                margin-top: 20px;
+                border-radius: 10px;
+                transition: box-shadow .2s, border-color .2s;
+            }
+            .card:hover {
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+                 border-color: teal;
+            }
            
         </style>
     </head>
@@ -52,9 +63,11 @@
             </section>
             <section id="projects">
             <h2>Projects</h2>
-            <ul>
-                <li><a href="https://github.com/JMartin8992/firstsite">First site</a></li>
-            </ul>
+            <div class="card">
+                <h3>First Class</h3>
+                <p>A practice website where I am learning Web development</p>
+                <a href="https://github.com/JMartin8992/firstsite">First site</a>
+            </div>
             </section>
             <section>
                 <h2>Contact</h2>
